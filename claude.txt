@@ -1,0 +1,7 @@
+pkill brave
+sleep 2
+/usr/lib/brave-browser/brave --remote-debugging-port=9222 https://claude.ai
+Se der erro de novo, tente:
+bashpkill brave
+sleep 2
+/usr/bin/brave --remote-debugging-port=9222 https://claude.ai
